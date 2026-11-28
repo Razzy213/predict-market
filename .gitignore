@@ -37,8 +37,7 @@ tmp/
 *.swp
 .claude/
 
-# --- Ops / infra / internal docs (kept local, not in the public portfolio repo) ---
+# --- Ops / infra (kept local, not in the public portfolio repo) ---
 /deploy.sh
 /docker-compose.prod.yml
 /scripts/
-/docs/
